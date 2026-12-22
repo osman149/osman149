@@ -145,13 +145,39 @@ Built the foundation of my professional career through practical engineering exp
 ## Technical Expertise
 
 ### Telecommunications & Network Engineering
-ISP Infrastructure · FTTH/FTTx/GPON · Broadband Network Architecture · MikroTik RouterOS & API · Juniper Routing & Switching · Huawei Equipment · Cisco Networking · BGP/VLAN/Routing · IPv4/IPv6 Management · Network Monitoring & Optimization · Network Security
+
+| Domain | Core Competencies | Technologies & Standards | Strategic Application |
+|--------|-------------------|-------------------------|----------------------|
+| ISP Infrastructure & Operations | Network design, capacity planning, service provisioning, NOC operations | FTTH, FTTx, GPON, Ethernet, Radio Link | Nationwide broadband delivery, last-mile connectivity |
+| Routing & Switching Architecture | BGP, OSPF, MPLS, VLAN design, inter-VLAN routing, redundancy | Juniper, Cisco, Huawei | Enterprise WAN, carrier-grade routing, network resilience |
+| MikroTik Ecosystem | RouterOS scripting, API integration, hotspot/PPPoE, bandwidth management | MikroTik RouterOS, RouterBOARD | ISP billing integration, CPE management, wireless ISP operations |
+| Network Security | Firewall policies, ACLs, VPN, DDoS mitigation, port security | MikroTik Firewall, Juniper SRX, Cisco ASA | Perimeter protection, secure remote access, threat prevention |
+| IP Address Management | IPv4/IPv6 planning, public IP allocation, subnetting, DHCP/DNS | RIPE/APNIC policies, BIND, ISC DHCP | Scalable addressing, multi-tenant ISP environments |
+| Monitoring & Optimization | Performance monitoring, SLA tracking, latency optimization, packet analysis | SNMP, NetFlow, PRTG, Wireshark | Service quality assurance, proactive fault management |
 
 ### Enterprise IT & Systems Engineering
-Enterprise Information Systems · Business Process Automation · Database Design & Management · Web-Based Business Applications · IT Infrastructure & Server Administration · System Analysis & Software Architecture · Linux/Apache/MySQL/PHP · cPanel Hosting & Deployment
+
+| Domain | Core Competencies | Technologies & Platforms | Strategic Application |
+|--------|-------------------|-------------------------|----------------------|
+| Enterprise Information Systems | ERP support, MIS, business intelligence, data warehousing | SQL Server, Oracle, Business Objects | Organizational data management, executive reporting |
+| Business Process Automation | Workflow design, process digitization, approval automation | PHP, Python, Shell scripting | Operational efficiency, reduced manual overhead |
+| Database Engineering | Schema design, normalization, query optimization, replication | MySQL, MariaDB, PostgreSQL | High-availability data tier, billing and subscriber databases |
+| Web-Based Business Applications | Full-stack development, CRM, portals, admin dashboards | PHP, JavaScript, HTML5, CSS3, Apache | Customer portals, employee self-service, management systems |
+| Server & Infrastructure Administration | Linux administration, virtualization, backup, disaster recovery | Ubuntu, CentOS, RHEL, Apache, cPanel | Uptime assurance, hosting infrastructure, system hardening |
+| System Analysis & Architecture | Requirements engineering, SDLC, technical documentation, system integration | UML, Visio, draw.io, Jira | Alignment of IT with business objectives, legacy modernization |
+| Hosting & Deployment | cPanel/WHM, shared hosting, DNS management, SSL/TLS | cPanel, WHM, Cloudflare, Let's Encrypt | Web presence management, domain operations, secure delivery |
 
 ### Software Engineering & AI
-PHP & MySQL/MariaDB · JavaScript/HTML5/CSS3 · ISP Billing Platforms · SaaS Development · API Integration & Automation · AI-Assisted Development · Intelligent Business Workflows · AI-Driven Operational Management
+
+| Domain | Core Competencies | Technologies & Frameworks | Strategic Application |
+|--------|-------------------|-------------------------|----------------------|
+| Backend Development | REST APIs, microservices, business logic, database integration | PHP 8+, MySQL/MariaDB, PDO | ISP billing engine, transaction processing, business logic layer |
+| Frontend Engineering | Responsive UI, admin panels, client-side interactivity | JavaScript, HTML5, CSS3, Bootstrap | Customer portals, staff dashboards, reporting interfaces |
+| SaaS Product Development | Multi-tenancy, subscription billing, user management, APIs | PHP, MySQL, API-first architecture | Scalable software platforms, recurring revenue models |
+| API Integration & Automation | Third-party integration, webhooks, data synchronization, ETL | REST, SOAP, JSON, XML, webhooks | Payment gateways, MikroTik API, SMS gateways, accounting software |
+| AI-Assisted Development | Code generation, automated testing, prompt engineering, AI tooling | GitHub Copilot, AI coding assistants | Accelerated development cycles, reduced technical debt |
+| Intelligent Business Workflows | Process automation, decision support, anomaly detection | AI/ML integration, rule engines | Smart billing, predictive maintenance, automated ticket routing |
+| AI-Driven Operational Management | Operational analytics, forecasting, intelligent alerting | AI-assisted dashboards, data visualization | Executive decision support, network capacity forecasting |
 
 ---
 
